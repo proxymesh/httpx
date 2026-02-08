@@ -60,6 +60,12 @@ WebSocket support for HTTPX.
 
 Provides a [pytest](https://docs.pytest.org/en/latest/) fixture to mock HTTPX within test cases.
 
+### python-proxy-headers
+
+[GitHub](https://github.com/proxymesh/python-proxy-headers) - [Documentation](https://python-proxy-headers.readthedocs.io/)
+
+Adds support for sending custom headers to proxy servers and receiving proxy response headers from the CONNECT request. Useful for proxy services that provide metadata via custom headers.
+
 ### RESPX
 
 [GitHub](https://github.com/lundberg/respx) - [Documentation](https://lundberg.github.io/respx/)
